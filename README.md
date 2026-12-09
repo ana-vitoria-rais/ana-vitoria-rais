@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="./header.svg" alt="Ana Vitória Morais" width="100%" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:ec4899,100:a855f7&height=240&section=header&text=Ana%20Vit%C3%B3ria%20Morais&fontSize=52&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Software%20Engineering%20%C2%B7%20Artificial%20Intelligence%20%C2%B7%20Data&descSize=18&descAlignY=58" width="100%" alt="header" />
 </div>
 
 <p align="center">
@@ -132,14 +132,6 @@
 
 <br>
 
-<h2 align="center">🐍 Contribution Activity</h2>
-
-<p align="center">
-  <img alt="snake" src="https://raw.githubusercontent.com/ana-vitoria-rais/ana-vitoria-rais/output/github-snake-dark.svg" />
-</p>
-
-<br>
-
 <h2 align="center">📬 Get in Touch</h2>
 
 <p align="center">
@@ -151,8 +143,6 @@
   </a>
 </p>
 
-<br>
-
 <div align="center">
-  <img src="./landscape.svg" alt="Pink and purple sunset landscape" width="100%" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:a855f7,100:ec4899&height=200&section=footer&reversal=true&text=Thanks%20for%20visiting%20%F0%9F%92%9C&fontSize=26&fontColor=ffffff&fontAlignY=65&animation=twinkling" width="100%" alt="footer" />
 </div>
