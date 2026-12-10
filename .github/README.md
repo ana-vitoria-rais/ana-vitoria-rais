@@ -17,7 +17,7 @@
 <hr>
 
 <p align="center">
-  Software Engineering undergraduate (3rd semester, Brazil), working at the intersection of <b>artificial intelligence</b> and <b>software development</b>.<br>
+  Software Engineering undergraduate (5rd semester, Brazil), working at the intersection of <b>artificial intelligence</b> and <b>software development</b>.<br>
   Self-taught, fast learner, and passionate about turning ideas into practical solutions.<br>
   Taking part in <b>undergraduate research (Iniciação Científica) funded by CNPq</b>.<br>
   Two-time <b>1st place winner</b> in hackathons and innovation challenges.
