@@ -1,6 +1,5 @@
 <div align="center">
-<img src=".github/hud.svg" alt="Ana Vitória HUD" width="100%"></div>
-
+<img src=".github/hud.svg" alt="Ana Vitória HUD" width="100%">
 <p align="center">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=22&pause=1200&color=D946EF&center=true&vCenter=true&width=640&lines=Hackathon+Winner+%F0%9F%8F%86;Software+Engineering+Student;Artificial+Intelligence+%26+Data+Enthusiast;Turning+ideas+into+practical+solutions+%E2%9C%A8" alt="Typing SVG" />
 </p>
