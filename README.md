@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="./hud.svg" alt="Ana Vitória HUD" width="100%" />
+<img src=".github/hud.svg" alt="Ana Vitória HUD" width="100%">
 </div>
 
 <p align="center">
