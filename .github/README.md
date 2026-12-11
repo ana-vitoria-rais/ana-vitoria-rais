@@ -104,7 +104,7 @@
 
 <p align="center">
   <b>Undergraduate Researcher — CNPq (Iniciação Científica)</b><br>
-  [One line about your research topic, if you want to share it.]
+  And Braking Tech Group researcher.
 </p>
 
 <br>
