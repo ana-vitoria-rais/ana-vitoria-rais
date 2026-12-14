@@ -64,7 +64,7 @@
 
 <p align="center">
   Chatbot solution developed to simplify the request for a <b>first-time water connection</b> with SANEAGO,<br>
-  making the process faster and more accessible to citizens.
+  making the process faster and more accessible to citizens, improving the first water connection.
 </p>
 
 <table align="center">
