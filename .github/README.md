@@ -104,7 +104,7 @@
 
 <p align="center">
   <b>Undergraduate Researcher — CNPq (Iniciação Científica)</b><br>
-  And Braking Tech Group researcher.
+  And Braking Tech Group researcher, Robotics e Scientific Articles writer.
 </p>
 
 <br>
