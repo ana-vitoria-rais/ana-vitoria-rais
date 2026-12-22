@@ -56,7 +56,7 @@
 
 <br>
 
-<h2 align="center">🚀 Projects &amp; Achievements</h2>
+<h2 align="center">🚀✨Projects &amp; Achievements</h2>
 
 <hr>
 
